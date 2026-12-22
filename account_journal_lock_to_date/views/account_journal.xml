@@ -20,7 +20,7 @@
         <field name="model">account.journal</field>
         <field name="inherit_id" ref="account.view_account_journal_tree" />
         <field name="arch" type="xml">
-            <field name="type" position="after">
+            <field name="code" position="before">
                 <field name="fiscalyear_lock_to_date" optional="show" />
                 <field name="period_lock_to_date" optional="show" />
             </field>
